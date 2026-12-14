@@ -19,8 +19,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager 'platforms;android-37'
+
+      - run: sdkmanager 'platforms;android-35'
       - working-directory: upstream
         run: chmod +x gradlew && ./gradlew :app:assembleDebug -DskipFormatKtlint --stacktrace
       - uses: actions/upload-artifact@v4
